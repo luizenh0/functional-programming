@@ -170,4 +170,4 @@ VENDAS_FIXAS = [
 - **Pessoa 4**: Silvanir Nascimento dos Santos (Matrícula: 2326784) - Testadora e Validação de Qualidade (Desenvolvimento de testes unitários)
 
 ### Licença
-Este projeto foi desenvolvido como parte da atividade extensionista G436 da Universidade de Fortaleza (UNIFOR). Todos os direitos são reservados à UNIFOR e aos autores do projeto, conforme as diretrizes da instituição.
+Este projeto foi desenvolvido como parte da Disciplina de Programação funcional - N704 da Universidade de Fortaleza (UNIFOR). Todos os direitos são reservados à UNIFOR e aos autores do projeto, conforme as diretrizes da instituição.
