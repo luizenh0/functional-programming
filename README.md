@@ -163,11 +163,6 @@ VENDAS_FIXAS = [
     {"produto": "Tênis", "preco": 200.0, "quantidade": 1},
 ]
 ```
-## Integrantes, Matriculas e Papeis
-- **Pessoa 1**: Isadora Lanne Aguiar de Castro (Matrícula: 2323864) - Analista de Requisitos e Documentação
-- **Pessoa 2**: Luiz Henrique Lopes (Matrícula: 2326254)  - Responsável pelo desenvolvimento (parte 1) e Analista de Requisitos
-- **Pessoa 3**: Anyele Ventura Lima (Matrícula: 2323813) - Responsável pelo desenvolvimento (parte 2)
-- **Pessoa 4**: Silvanir Nascimento dos Santos (Matrícula: 2326784) - Testadora e Validação de Qualidade (Desenvolvimento de testes unitários)
 
 ### Licença
 Este projeto foi desenvolvido como parte da Disciplina de Programação funcional - N704 da Universidade de Fortaleza (UNIFOR). Todos os direitos são reservados à UNIFOR e aos autores do projeto, conforme as diretrizes da instituição.
